@@ -1,10 +1,12 @@
 {
-  "version": "5.4.22",
-  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.4.22.zip",
-  "sha256": "3d64dd7249b56bedf9fba3510d486187f023113286e796ba9820f034ba34a54e",
+  "version": "5.5.0",
+  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.5.0.zip",
+  "sha256": "236f8088b8ab6ce24e7e85f1c33fde7a16580fe3a212840a809ce2c80d00685d",
   "notes": [
-    "Agrega Eliminar pago y rehacer en cada factura que figura completa.",
-    "Muestra todos los pagos guardados en el historial y permite eliminar uno o eliminar todo; los PDF anteriores se conservan.",
-    "Mantiene la captura completa factura por factura de V5.4.21; Rivadavia Facturas y San Cristobal no se modifican."
+    "Nuevo módulo independiente: Sancor y otras aseguradoras por correo.",
+    "Perfiles editables, revisión previa de PDF y mensajes, copia obligatoria e historial con control de duplicados.",
+    "Reconoce MiPyME por encabezado/código 201, incluso en boca 80.",
+    "Envío Microsoft Graph: requiere configurar registro propio y conectar la cuenta desde el nuevo módulo.",
+    "Rivadavia, San Cristóbal y pagos conservan sus archivos originales."
   ]
 }
