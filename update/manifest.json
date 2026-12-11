@@ -1,12 +1,12 @@
 {
-  "version": "5.5.0",
-  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.5.0.zip",
-  "sha256": "236f8088b8ab6ce24e7e85f1c33fde7a16580fe3a212840a809ce2c80d00685d",
+  "version": "5.5.1",
+  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.5.1.zip",
+  "sha256": "f05901fed0f806d61af271e759147349c980f6cf522747fd7925537960b73189",
   "notes": [
-    "Nuevo módulo independiente: Sancor y otras aseguradoras por correo.",
-    "Perfiles editables, revisión previa de PDF y mensajes, copia obligatoria e historial con control de duplicados.",
-    "Reconoce MiPyME por encabezado/código 201, incluso en boca 80.",
-    "Envío Microsoft Graph: requiere configurar registro propio y conectar la cuenta desde el nuevo módulo.",
+    "Configuración visual de zona principal y alternativa para leer el número de siniestro.",
+    "Formato del siniestro configurable mediante un ejemplo real, sin expresiones técnicas.",
+    "Lectura rápida: texto directo del recorte y OCR solamente sobre la zona pequeña cuando es necesario.",
+    "Prueba de detección antes de guardar la configuración de la aseguradora.",
     "Rivadavia, San Cristóbal y pagos conservan sus archivos originales."
   ]
 }
