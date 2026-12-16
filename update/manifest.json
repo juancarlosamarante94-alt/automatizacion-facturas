@@ -1,9 +1,13 @@
 {
-  "version": "5.5.1",
-  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.5.1.zip",
-  "sha256": "f05901fed0f806d61af271e759147349c980f6cf522747fd7925537960b73189",
+  "version": "5.6.0",
+  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.6.0.zip",
+  "sha256": "922b4daaba8d648edebb182998c18df13398aa6791eae2e5e2823179c3766116",
   "notes": [
-    "Versión estable restaurada temporalmente.",
-    "La actualización 5.6.0 fue retirada porque el paquete publicado quedó incompleto."
+    "Nuevo cargador para La Segunda desde la carpeta compartida.",
+    "Lee el siniestro de la segunda hoja y busca el bloque final sin ceros iniciales.",
+    "Permite probar la primera factura sin subir y luego procesar el lote validado.",
+    "Guarda credenciales cifradas, historial y diagnósticos de error por separado.",
+    "Incluye un punto de restauración local completo a la versión estable V5.5.1.",
+    "Rivadavia, San Cristóbal, pagos y correos conservan sus motores originales."
   ]
 }
