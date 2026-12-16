@@ -1,10 +1,11 @@
 {
-  "version": "5.6.6",
-  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.6.6.zip",
-  "sha256": "7a722d77edda522a500b7f385764bd56168fe2898da962c4fc8cbe8538e5bb57",
+  "version": "5.6.7",
+  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.6.7.zip",
+  "sha256": "2f8709c410b99b98a4761ca323801fd54c1ae64039d00caf49d18bc8b293bb21",
   "notes": [
     "La Segunda cierra automáticamente el aviso de Nueva factura cuando aparece.",
-    "Luego entra en Documentos, pulsa Nuevo documento y selecciona el PDF.",
+    "Luego entra en Documentos y pulsa el botón Agregar documento.",
+    "Conserva compatibilidad con los textos Nuevo documento y Subir documentos.",
     "Conserva la búsqueda y el clic robusto sobre la solicitud filtrada.",
     "Rivadavia, San Cristóbal, pagos y correos conservan sus motores originales."
   ]
