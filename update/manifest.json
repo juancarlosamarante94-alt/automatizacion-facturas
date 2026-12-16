@@ -1,10 +1,11 @@
 {
-  "version": "5.6.1",
-  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.6.1.zip",
-  "sha256": "752b62245a7cbf4c38550724d7710db734b88d5894753d58553d71b134c12cb8",
+  "version": "5.6.2",
+  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.6.2.zip",
+  "sha256": "d4e36e252d6f297a4cb5396fa5105adfcae5d4c9ba5a6a2b29fc74234ebda14a",
   "notes": [
     "Corrige el ingreso a La Segunda cuando vence la cookie temporal de inicio de sesión.",
-    "Detecta la pantalla Restart login cookie not found y vuelve automáticamente a la aplicación.",
+    "Espera que el portal termine de cargar antes de detectar el formulario o el error de acceso.",
+    "Pulsa automáticamente Back to Application para generar un acceso nuevo.",
     "Rivadavia, San Cristóbal, pagos y correos conservan sus motores originales."
   ]
 }
