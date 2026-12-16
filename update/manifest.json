@@ -1,11 +1,11 @@
 {
-  "version": "5.6.2",
-  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.6.2.zip",
-  "sha256": "d4e36e252d6f297a4cb5396fa5105adfcae5d4c9ba5a6a2b29fc74234ebda14a",
+  "version": "5.6.3",
+  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.6.3.zip",
+  "sha256": "57e8488bdd299e646f667bd48a45e71c78d0c6c1b1e29793b7c48d80a0aeace5",
   "notes": [
-    "Corrige el ingreso a La Segunda cuando vence la cookie temporal de inicio de sesión.",
-    "Espera que el portal termine de cargar antes de detectar el formulario o el error de acceso.",
-    "Pulsa automáticamente Back to Application para generar un acceso nuevo.",
+    "La Segunda ahora abre desde la dirección permanente del Portal de Proveedores.",
+    "El inicio de sesión genera parámetros y cookies nuevos en cada acceso.",
+    "Se elimina la dependencia del enlace temporal login-actions que producía el error de cookie.",
     "Rivadavia, San Cristóbal, pagos y correos conservan sus motores originales."
   ]
 }
