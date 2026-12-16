@@ -1,12 +1,11 @@
 {
-  "version": "5.6.5",
-  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.6.5.zip",
-  "sha256": "62fbe15fbc523cef53fc10df712d24c44b1cbc4321ce8979cc552634071c420b",
+  "version": "5.6.6",
+  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.6.6.zip",
+  "sha256": "7a722d77edda522a500b7f385764bd56168fe2898da962c4fc8cbe8538e5bb57",
   "notes": [
-    "La Segunda espera y reintenta mientras la tabla dinámica termina de filtrarse.",
-    "Detecta la primera celda Número en tablas HTML, componentes con roles y iframes.",
-    "Prueba clic normal, clic JavaScript y eventos propagados para componentes Guidewire.",
-    "Agrega diagnóstico de filas, iframes y HTML cuando no puede abrir el resultado.",
+    "La Segunda cierra automáticamente el aviso de Nueva factura cuando aparece.",
+    "Luego entra en Documentos, pulsa Nuevo documento y selecciona el PDF.",
+    "Conserva la búsqueda y el clic robusto sobre la solicitud filtrada.",
     "Rivadavia, San Cristóbal, pagos y correos conservan sus motores originales."
   ]
 }
