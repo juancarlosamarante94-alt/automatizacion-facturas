@@ -1,13 +1,10 @@
 {
-  "version": "5.6.0",
-  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.6.0.zip",
-  "sha256": "922b4daaba8d648edebb182998c18df13398aa6791eae2e5e2823179c3766116",
+  "version": "5.6.1",
+  "url": "https://raw.githubusercontent.com/juancarlosamarante94-alt/automatizacion-facturas/main/update/app_5.6.1.zip",
+  "sha256": "752b62245a7cbf4c38550724d7710db734b88d5894753d58553d71b134c12cb8",
   "notes": [
-    "Nuevo cargador para La Segunda desde la carpeta compartida.",
-    "Lee el siniestro de la segunda hoja y busca el bloque final sin ceros iniciales.",
-    "Permite probar la primera factura sin subir y luego procesar el lote validado.",
-    "Guarda credenciales cifradas, historial y diagnósticos de error por separado.",
-    "Incluye un punto de restauración local completo a la versión estable V5.5.1.",
+    "Corrige el ingreso a La Segunda cuando vence la cookie temporal de inicio de sesión.",
+    "Detecta la pantalla Restart login cookie not found y vuelve automáticamente a la aplicación.",
     "Rivadavia, San Cristóbal, pagos y correos conservan sus motores originales."
   ]
 }
